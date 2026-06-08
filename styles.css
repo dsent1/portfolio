@@ -5,7 +5,7 @@ main {
   background-color: hsla(0, 0%, 100%, 0);
 }
 
-/* Visited */
+/* Visited coloring*/
 a {
   color: #0000ee;
   text-decoration: underline;
@@ -72,12 +72,8 @@ h2 {
 }
 
 .avatar {
-  border-top: 1px solid #808080;
-  border-bottom: 1px solid #808080;
-  border-left: 4px solid #000000;
-  border-right: 4px solid #000000;
-  padding: 0 6px;
-  background-color: #ffffff;
+  width: 180px;
+  height: auto;
   flex-shrink: 0;
 }
 
