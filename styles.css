@@ -1,0 +1,169 @@
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+  background-color: hsla(0, 0%, 100%, 0);
+}
+
+/* Visited */
+a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551a8b;
+}
+
+
+hr {
+  border: none;
+  border-top: 2px solid #000000;
+  margin: 16px auto;
+  max-width: 720px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 4px;
+}
+
+
+.site-header {
+  text-align: center;
+  padding: 16px;
+}
+
+.site-title {
+  font-size: 2.2rem;
+  letter-spacing: 6px;
+  margin: 0;
+}
+
+.tagline {
+  margin: 4px 0 16px;
+  font-style: italic;
+}
+
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.site-nav a {
+  display: block;
+  padding: 6px 18px;
+  background-color: #c0c0c0;
+  border: 2px outset #ffffff;
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-grid {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.avatar {
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #808080;
+  border-left: 4px solid #000000;
+  border-right: 4px solid #000000;
+  padding: 0 6px;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+
+.project-list {
+  list-style-type: square;
+  padding-left: 28px;
+}
+
+.project-list li {
+  margin-bottom: 8px;
+}
+
+
+.contact-form {
+  margin-top: 12px;
+}
+
+.form-row {
+  margin: 8px 0;
+}
+
+.form-row label {
+  display: inline-block;
+  width: 80px;
+  font-weight: bold;
+  vertical-align: top;
+}
+
+.form-row input,
+.form-row textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 4px;
+  border: 2px inset #808080;
+  background-color: #ffffff;
+  width: 60%;
+}
+
+.form-row button {
+  font-family: inherit;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 6px 24px;
+  background-color: #c0c0c0;
+  border: 2px outset #ffffff;
+  cursor: pointer;
+}
+
+.form-row button:active {
+  border-style: inset;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.75rem;
+}
+
+
+@media (max-width: 600px) {
+  .site-title {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+  }
+
+  .site-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .about-grid {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .form-row label {
+    display: block;
+    width: auto;
+  }
+
+  .form-row input,
+  .form-row textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
